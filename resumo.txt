@@ -1,0 +1,23 @@
+
+@staticmethod
+- Permite criar métodos que pertencem à classe, não à instância.
+- Úteis para funções utilitárias relacionadas ao domínio.
+
+Dataclasses
+- Reduzem código repetitivo (init, repr, eq).
+- Permitem uso de field() para valores padrão e controle de inicialização.
+
+Eventos de Domínio
+- Registram fatos importantes no ciclo de vida de uma entidade.
+- Ex: CategoryCreated, CategoryUpdated.
+- Facilitam integração e reações sem acoplamento direto.
+
+Decoradores
+- Funções que recebem outra função e retornam uma versão modificada.
+- Ex: @staticmethod, @classmethod, @property.
+- Também podem ser criados para adicionar lógica extra.
+
+DDD (Domain-Driven Design)
+- Foca em representar o negócio no código.
+- Entidades como Category refletem conceitos do domínio.
+- Eventos de domínio registram acontecimentos e mantêm o sistema alinhado com a linguagem do negócio.
